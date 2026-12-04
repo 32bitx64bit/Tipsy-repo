@@ -1,14 +1,14 @@
 Package: tipsy
-Version: 2.1.4
+Version: 2.1.5
 Architecture: amd64
 Maintainer: Tipsy Contributors <32bitx64bit@users.noreply.github.com>
-Installed-Size: 60536
+Installed-Size: 60552
 Depends: libqt6core6 | libqt6core6t64, libqt6gui6 | libqt6gui6t64, libqt6widgets6 | libqt6widgets6t64, libx11-6, libx11-xcb1, libxcb1, libxext6, libxrandr2, libxtst6, libxi6, libegl1, libgles2, libpango-1.0-0, libpangocairo-1.0-0, libpangoft2-1.0-0, libcairo2, libpulse0
-Filename: pool/tipsy_2.1.4_amd64.deb
-Size: 16952656
-MD5sum: 70c0c081aeaf55333fc2259c5aaa2370
-SHA1: 1e7901f00e34c352f587660aa75ef232fc671011
-SHA256: 6e7f132a0d3d2c3b4e43c1c47a98c7cc213e97b5f416f46e3bc0f52f61fc0fc1
+Filename: pool/tipsy_2.1.5_amd64.deb
+Size: 16958776
+MD5sum: abbec88979a2701f7babdd6905d19f58
+SHA1: b00c6d97a06824ff372dc82cf90f32a205be0310
+SHA256: d0750e42d4f3aba768604af84f2b84e5a943eb2452ef3491eb77346b93ffd67f
 Section: games
 Priority: optional
 Homepage: https://github.com/32bitx64bit/Tipsy

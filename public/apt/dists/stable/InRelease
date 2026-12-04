@@ -4,36 +4,36 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 14 Nov 2026 06:27:41 +0000
+Date: Fri, 04 Dec 2026 02:42:05 +0000
 Description: Official Tipsy Linux packages
 Label: Tipsy
 Origin: Tipsy
 Suite: stable
 MD5Sum:
- f757fbd8d73a7ec500bc90792f8f9351              970 main/binary-amd64/Packages
- 3faa31e56e7f65d962f710062db1d790              584 main/binary-amd64/Packages.gz
+ 75a4ceb6e255f8af84c7245e05c1154c              970 main/binary-amd64/Packages
+ f4a48dfc4521a61ab30e5f2efb8ff691              589 main/binary-amd64/Packages.gz
 SHA1:
- 45418bf912e4f7b08ec177157cda5a2266754daa              970 main/binary-amd64/Packages
- adae69e9eef5cf2be42b4c8f5866675e805a0ae3              584 main/binary-amd64/Packages.gz
+ 2abf8197c730708e5dd3e69a6325b2deeb6b11ce              970 main/binary-amd64/Packages
+ ff2cc5c190fc47fb4a6a8002432b30626a223ae3              589 main/binary-amd64/Packages.gz
 SHA256:
- 5b40708bbbc2affeb482b449b743eefea959bcc46aab9be87221f2f486252d4c              970 main/binary-amd64/Packages
- 9756fa3f0aaecdf9e0f2b2fff0796d84245dcbad54ab4829c2232970138ef73b              584 main/binary-amd64/Packages.gz
+ 601aecfd2bd945df3cab5cf9eb8678532b675e9915d32c28def587588343fb80              970 main/binary-amd64/Packages
+ 1a9d9472f163b4fcada455e7c2fe145c31a6c7ca9197a3b838d469e0d323d715              589 main/binary-amd64/Packages.gz
 SHA512:
- 4f004c207b1c99f9a766b0954201cb3062945a495327234a8b900d5e9d433cb0ee673fab04aa003d708c709c2d8bd3e706c194e6fce475ae19228a2c56668b5f              970 main/binary-amd64/Packages
- 2938bd4e6beb2c8363c9c116540e08f79b51feffc71d5429c8bacaa86046f4f5cc896dd314d2aad3f285f6dbd2b489bc7e4c3daf55f3d1983dafe45ea4533b30              584 main/binary-amd64/Packages.gz
+ fbd2e1ada4ebc1f00b5badf67e36926e44ded3e49f70f3e6eff64cd3761c3d3f275bf25ea294333adfafd503b2c09144b954aea7035349dfb40c5b8111d55a5d              970 main/binary-amd64/Packages
+ d6819bc5520ce78715a932adde718014cdc563d1f676fe0357c3393b5e1ab7e800c00cfd8eb1ae85c07a71ede10ca33a6ad5424485162bfc0666b2e66103085b              589 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEGWjN0BR+CMDTeHTyJ1o0D3GB+9oFAmr3/10ACgkQJ1o0D3GB
-+9pyLw//QgE30i3EucGJM2tM8t0iCMr4Pf6Op0/R9cyR5pq/nHNyyM6M3t9c5nAL
-d5Aeh51tpEuMsHEK8/N3aotyHDFauhEv8c41A+sXCGBhUba1SG0hdxnYjGQRk0xh
-xcKlgfYPpS7W1icmLKUap6RuNsBUQvRibqYN6aOLy+54MMS0jiIgGztk0pEJRtxM
-Goqxd51Y4c++w23caQNl1bA44Lnry9BA8FxCEohf+pi/Q84bbxhiQghHwOGLmk9j
-hYThvGlK7jkNMQzxPISFeFOtbbJtTeD4WX3BJdfm/GQ7+akKt2cLOsBA8Ipvp6JT
-WFI3rDd5qFT/db8QUHl/FMh5QNjJK+j5Pa6pVnGGFqKCVi2un/KbizHeNR2+XCi8
-86+fGxCWYv0SMRpZnw0+yIMuSlYVKsN1Pvo21W3AU7idORDK587/hiqok66qB/jv
-Jy99HtZhs9SaHMeKOYpz7j6ii1Tz1Axgz8Jj0H+60OqDpBV9zktiM2HrifuDB/Ag
-bVvGf5DIO0Te0Q/xnvPCnkVRrNOT6fqpnhdx4xSnc+XZvViG0EqrVO8Hc4yMVzRC
-jaL92bAuB7nsaWPzoN2cvxsF5BG214fNPpyGRRacYf4jKD2OC04WUChcBYUuGAR/
-Veyo30AwMOtsZ2WTzGxKHkJ1EQ10x+COUwAFf5r7GUGnmJINtMM=
-=irSa
+iQIzBAEBCgAdFiEEGWjN0BR+CMDTeHTyJ1o0D3GB+9oFAmsSKH0ACgkQJ1o0D3GB
++9o2ExAAtBuElyxETHuhaB766HqNgHNuYPXugORep2w0cw2ic3UWFavMJE+1cpfQ
++x9LMb5EgmP5nVb+XtBt40lxT7BjF5WRKPz4Fkxa2XpyOBNwo44GSLx5xFBIAnG5
+D0t5GZYnbvAzF0q/EN46F51w+KdLIxTTfuSxvOS2boUIPRMpS//hIZ6kcbcpBWLI
++QmYoodFWRXHCJy7vChyY0I6elrXKSyNUzDUgjq389GVo7ZLoFhmPse6Zp0H1EFJ
+Ic+AEo5bhCZa6pTH/oY4NVj+N6GUX/RFmtF6NVd/4N4WMyBQGUS64oHHInBrxpDm
+THi0+XQY9mL+VnUBj5t/eT3RFKKwBo5TiYuHWFq8Wnra+sANvCNxvhuBscQ9N3pp
+KX0xJLnJXEPCZ3yvXu6kSx0WgVoa/BtwErYHWsLUzAwkjHXeZsK5b0oELuSQw6cn
+CEY05kYnGcc224LmOY6qFqdO4vl88U5GdQhEnhjy0I5Y1WvigOZBCVhy0VsygG3x
+5vfDSFOq87HoTMvJvmxSUPGu4sos/lDso2/kNV5y5IUtt9xXuuUCBqS2j4R4VRns
+O61vwl1eAHH4dl/dFat54mJZUuOIhwjmqBxxDcfDYGU8rVv6TWtvhV/nn2uDPhA9
+z9H8MvneCM6Wbs//6wu02amoud6Njl8wJ+z+vEeocmT0M/mz+pQ=
+=6a0r
 -----END PGP SIGNATURE-----
